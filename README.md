@@ -6,9 +6,9 @@
 
 | 프로젝트 | 설명 |
 |---|---|
-| [holestore-dictation-mac](https://github.com/seokhyun-mcyk/holestore-dictation-mac) | Mac 메뉴바 받아쓰기 앱. 단축키를 누르고 말하면 지금 입력칸에 바로 들어갑니다. Whisper + Apple MLX로 Mac 안에서만 처리 |
-| [HaneulKeyboard](https://github.com/seokhyun-mcyk/HaneulKeyboard) | 두벌식 한글 모드 그대로 영어까지 치는 macOS 입력기 |
-| [HaneulKeyboard-Windows](https://github.com/seokhyun-mcyk/HaneulKeyboard-Windows) | 하늘키보드 Windows판 설치본 |
+| [holestore-dictation-mac](https://github.com/holestore/holestore-dictation-mac) | Mac 메뉴바 받아쓰기 앱. 단축키를 누르고 말하면 지금 입력칸에 바로 들어갑니다. Whisper + Apple MLX로 Mac 안에서만 처리 |
+| [HaneulKeyboard](https://github.com/holestore/HaneulKeyboard) | 두벌식 한글 모드 그대로 영어까지 치는 macOS 입력기 |
+| [HaneulKeyboard-Windows](https://github.com/holestore/HaneulKeyboard-Windows) | 하늘키보드 Windows판 설치본 |
 
 #### 요즘 다루는 것
 
